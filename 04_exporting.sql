@@ -1,0 +1,19 @@
+SELECT
+  unique_key,
+  created_date,
+  closed_date,
+  due_date,
+  agency,
+  agency_name,
+  complaint_type,
+  descriptor,
+  location_type,
+  incident_zip,
+  borough,
+  status,
+  open_data_channel_type,
+  latitude,
+  longitude,
+  resolution_hours,
+  is_overdue
+FROM clean_311;

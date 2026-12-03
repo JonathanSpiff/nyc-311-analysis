@@ -1,0 +1,1752 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1120.1648                               -->
+<workbook original-version='18.1' source-build='2026.3.2 (20263.26.1120.1648)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='clean_311_tableau' inline='true' name='federated.01jmjco07bp2n215094tp0264ouh' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='clean_311_tableau' name='textscan.08td3eb0cnquwz17qvaye0d8ckko'>
+            <connection class='textscan' directory='/Users/jonathan/nyc-311-analysis' filename='clean_311_tableau.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.08td3eb0cnquwz17qvaye0d8ckko' name='clean_311_tableau.csv' table='[clean_311_tableau#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en' separator=','>
+            <column datatype='integer' name='unique_key' ordinal='0' />
+            <column datatype='datetime' name='created_date' ordinal='1' />
+            <column datatype='datetime' name='closed_date' ordinal='2' />
+            <column datatype='datetime' name='due_date' ordinal='3' />
+            <column datatype='string' name='agency' ordinal='4' />
+            <column datatype='string' name='agency_name' ordinal='5' />
+            <column datatype='string' name='complaint_type' ordinal='6' />
+            <column datatype='string' name='descriptor' ordinal='7' />
+            <column datatype='string' name='location_type' ordinal='8' />
+            <column datatype='integer' name='incident_zip' ordinal='9' />
+            <column datatype='string' name='borough' ordinal='10' />
+            <column datatype='string' name='status' ordinal='11' />
+            <column datatype='string' name='open_data_channel_type' ordinal='12' />
+            <column datatype='real' name='latitude' ordinal='13' />
+            <column datatype='real' name='longitude' ordinal='14' />
+            <column datatype='real' name='resolution_hours' ordinal='15' />
+            <column datatype='integer' name='is_overdue' ordinal='16' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;¤&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>unique_key</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[unique_key]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>unique_key</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>created_date</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[created_date]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>created_date</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>closed_date</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[closed_date]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>closed_date</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>due_date</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[due_date]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>due_date</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>agency</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[agency]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>agency</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>agency_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[agency_name]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>agency_name</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>complaint_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[complaint_type]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>complaint_type</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>descriptor</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[descriptor]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>descriptor</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>location_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[location_type]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>location_type</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>incident_zip</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[incident_zip]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>incident_zip</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>borough</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[borough]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>borough</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[status]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>status</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>open_data_channel_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[open_data_channel_type]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>open_data_channel_type</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>latitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[latitude]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>latitude</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>longitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[longitude]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>longitude</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>resolution_hours</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[resolution_hours]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>resolution_hours</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_overdue</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[is_overdue]</local-name>
+            <parent-name>[clean_311_tableau.csv]</parent-name>
+            <remote-alias>is_overdue</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='clean_311_tableau.csv' datatype='table' name='[__tableau_internal_object_id__].[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]' role='measure' type='quantitative' />
+      <column caption='Agency' datatype='string' name='[agency]' role='dimension' type='nominal' />
+      <column caption='Agency Name' datatype='string' name='[agency_name]' role='dimension' type='nominal' />
+      <column caption='Borough' datatype='string' name='[borough]' role='dimension' type='nominal' />
+      <column caption='Closed Date' datatype='datetime' name='[closed_date]' role='dimension' type='ordinal' />
+      <column caption='Complaint Type' datatype='string' name='[complaint_type]' role='dimension' type='nominal' />
+      <column caption='Created Date' datatype='datetime' name='[created_date]' role='dimension' type='ordinal' />
+      <column caption='Descriptor' datatype='string' name='[descriptor]' role='dimension' type='nominal' />
+      <column caption='Due Date' datatype='datetime' name='[due_date]' role='dimension' type='ordinal' />
+      <column aggregation='Sum' caption='Incident Zip' datatype='integer' default-format='*00000' name='[incident_zip]' role='dimension' semantic-role='[ZipCode].[Name]' type='ordinal' />
+      <column caption='Is Overdue' datatype='integer' name='[is_overdue]' role='measure' type='quantitative' />
+      <column aggregation='Avg' caption='Latitude' datatype='real' name='[latitude]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
+      <column caption='Location Type' datatype='string' name='[location_type]' role='dimension' type='nominal' />
+      <column aggregation='Avg' caption='Longitude' datatype='real' name='[longitude]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
+      <column caption='Open Data Channel Type' datatype='string' name='[open_data_channel_type]' role='dimension' type='nominal' />
+      <column caption='Resolution Hours' datatype='real' name='[resolution_hours]' role='measure' type='quantitative' />
+      <column caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+      <column caption='Unique Key' datatype='integer' name='[unique_key]' role='dimension' type='ordinal' />
+      <column-instance column='[complaint_type]' derivation='None' name='[none:complaint_type:nk]' pivot='key' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='/Users/jonathan/Documents/clean_311_tableau.hyper' default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='12/03/2026 05:11:03 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <refresh>
+            <refresh-event add-from-file-path='clean_311_tableau' increment-value='%null%' refresh-type='create' rows-inserted='347650' timestamp-start='2026-12-03 17:11:00.100' />
+          </refresh>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>unique_key</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[unique_key]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>unique_key</remote-alias>
+              <ordinal>0</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>347650</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>created_date</remote-name>
+              <remote-type>135</remote-type>
+              <local-name>[created_date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>created_date</remote-alias>
+              <ordinal>1</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>datetime</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>293757</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>closed_date</remote-name>
+              <remote-type>135</remote-type>
+              <local-name>[closed_date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>closed_date</remote-alias>
+              <ordinal>2</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>datetime</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>114331</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>due_date</remote-name>
+              <remote-type>135</remote-type>
+              <local-name>[due_date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>due_date</remote-alias>
+              <ordinal>3</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>datetime</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>302</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>agency</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[agency]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>agency</remote-alias>
+              <ordinal>4</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>21</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>agency_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[agency_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>agency_name</remote-alias>
+              <ordinal>5</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>21</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>complaint_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[complaint_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>complaint_type</remote-alias>
+              <ordinal>6</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>321</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>descriptor</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[descriptor]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>descriptor</remote-alias>
+              <ordinal>7</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1411</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>location_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[location_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>location_type</remote-alias>
+              <ordinal>8</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>158</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>incident_zip</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[incident_zip]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>incident_zip</remote-alias>
+              <ordinal>9</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>321</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>borough</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[borough]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>borough</remote-alias>
+              <ordinal>10</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>status</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[status]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>status</remote-alias>
+              <ordinal>11</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>open_data_channel_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[open_data_channel_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>open_data_channel_type</remote-alias>
+              <ordinal>12</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>latitude</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[latitude]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>latitude</remote-alias>
+              <ordinal>13</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>87551</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>longitude</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[longitude]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>longitude</remote-alias>
+              <ordinal>14</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>87551</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>resolution_hours</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[resolution_hours]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>resolution_hours</remote-alias>
+              <ordinal>15</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>17549</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_overdue</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[is_overdue]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>is_overdue</remote-alias>
+              <ordinal>16</ordinal>
+              <family>clean_311_tableau.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:complaint_type:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;Bike/Roller/Skate&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Disorderly Youth&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Drinking&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;DSNY Internal&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;New Tree Request&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Panhandling&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;PLUMBING&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Recycling Basket Complaint&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Traffic&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Building/Use&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Drug Activity&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;E-Scooter&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Encampment&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Food Poisoning&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Illegal Fireworks&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Illegal Parking&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Tobacco or Non-Tobacco Sale&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;X-Ray Machine/Equipment&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;ELECTRIC&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Noise - Helicopter&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Noise - House of Worship&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Noise - Street/Sidewalk&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;SAFETY&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Special Operations&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Uprooted Stump&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Water Conservation&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Wayfinding&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Bike Rack&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Commercial Disposal Complaint&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Dirty Condition&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Green Taxi Complaint&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Maintenance or Facility&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Public Toilet&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Root/Sewer/Sidewalk Condition&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Special Projects Inspection Team (SPIT)&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Abandoned Bike&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Animal in a Park&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Bridge Condition&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Cranes and Derricks&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;FHV Licensee Complaint&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Indoor Sewage&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Noise - Commercial&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Residential Disposal Complaint&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Rodent&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;DEP Street Condition&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Drinking Water&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Hazardous Material&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Highway Sign - Damaged&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Illegal Posting&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Lead&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Missed Collection&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Standing Water&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;UNSANITARY CONDITION&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Curb Condition&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Green Taxi Report&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Illegal Animal Sold&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Industrial Waste&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Overgrown Tree/Branches&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Plumbing&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Waste Water Treatment Plant&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;WATER LEAK&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Beach/Pool/Sauna Complaint&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Building Marshal&apos;s Office&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Bus Stop Shelter Complaint&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;For Hire Vehicle Complaint&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;General Construction/Plumbing&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Lost Property&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Noise - Residential&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Posting Advertisement&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Sanitation Worker or Vehicle Complaint&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;BEST/Site Safety&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Boilers&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Dead/Dying Tree&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Dumpster Complaint&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Ferry Complaint&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Found Property&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Sewer Maintenance&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Street Light Condition&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Construction Lead Dust&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Dept of Investigations&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Derelict Vehicles&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Food Establishment&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Green Infrastructure&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Highway Sign - Missing&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Street Condition&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Street Sign - Damaged&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Unsanitary Animal Pvt Property&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Cooling Tower&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Damaged Tree&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;DOOR/WINDOW&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Mosquitoes&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Street Sweeping Complaint&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Unsanitary Pigeon Condition&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Violation of Park Rules&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Wood Pile Remaining&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Animal Facility - No Permit&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Day Care&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;For Hire Vehicle Report&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Indoor Air Quality&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Litter Basket Request&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Special Natural Area District (SNAD)&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Vendor Enforcement&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Water Maintenance&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Asbestos&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Building Drinking Water Tank&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Consumer Complaint&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;GENERAL&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Noise - Park&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Pet Sale&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Street Sign - Dangling&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Urinating in Public&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Bench&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Homeless Person Assistance&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Incorrect Data&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Lot Condition&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Non-Residential Heat&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Obstruction&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Outdoor Dining&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Smoking or Vaping&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Animal-Abuse&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;APPLIANCE&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Emergency Response Team (ERT)&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Illegal Animal Kept as Pet&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Mold&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Municipal Parking Facility&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;PAINT/PLASTER&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Taxi Licensee Complaint&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Unleashed Dog&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Bus Stop Shelter Placement&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Cannabis Retailer&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Dead Animal&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Dry Weather Discharge&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;ELEVATOR&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;FLOORING/STAIRS&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Noise&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Poison Ivy&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Taxi Report&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Broken Parking Meter&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Elevator&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Ferry Inquiry&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;HEAT/HOT WATER&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Illegal Dumping&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Institution Disposal Complaint&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;OUTSIDE BUILDING&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Real Time Enforcement&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Scaffold Safety&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Investigations and Discipline (IAD)&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Litter Basket Complaint&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Noise - Vehicle&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Non-Emergency Police Matter&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Street Sign - Missing&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Tattooing&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Taxi Complaint&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Unsanitary Animal Facility&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Abandoned Vehicle&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Air Quality&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Borough Office&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Electrical&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Harboring Bees/Wasps&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Highway Condition&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;LinkNYC&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Sidewalk Condition&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Tunnel Condition&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;AHV Inspection Unit&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Blocked Driveway&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Graffiti&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Illegal Tree Damage&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Lifeguard&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Mobile Food Vendor&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Taxi Compliment&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Traffic Signal Condition&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Water Quality&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='clean_311_tableau.csv' id='clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5'>
+            <properties context=''>
+              <relation connection='textscan.08td3eb0cnquwz17qvaye0d8ckko' name='clean_311_tableau.csv' table='[clean_311_tableau#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en' separator=','>
+                  <column datatype='integer' name='unique_key' ordinal='0' />
+                  <column datatype='datetime' name='created_date' ordinal='1' />
+                  <column datatype='datetime' name='closed_date' ordinal='2' />
+                  <column datatype='datetime' name='due_date' ordinal='3' />
+                  <column datatype='string' name='agency' ordinal='4' />
+                  <column datatype='string' name='agency_name' ordinal='5' />
+                  <column datatype='string' name='complaint_type' ordinal='6' />
+                  <column datatype='string' name='descriptor' ordinal='7' />
+                  <column datatype='string' name='location_type' ordinal='8' />
+                  <column datatype='integer' name='incident_zip' ordinal='9' />
+                  <column datatype='string' name='borough' ordinal='10' />
+                  <column datatype='string' name='status' ordinal='11' />
+                  <column datatype='string' name='open_data_channel_type' ordinal='12' />
+                  <column datatype='real' name='latitude' ordinal='13' />
+                  <column datatype='real' name='longitude' ordinal='14' />
+                  <column datatype='real' name='resolution_hours' ordinal='15' />
+                  <column datatype='integer' name='is_overdue' ordinal='16' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='Filter 1 (generated)' name='[Action1_40E2179055B04819842577485A2C5F28]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Borough Equity' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 2 (generated)' name='[Action2_19E50B24759146A7A5F85755C74D3B72]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Agency Performance' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Agency Performance'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='clean_311_tableau' name='federated.01jmjco07bp2n215094tp0264ouh' />
+          </datasources>
+          <datasource-dependencies datasource='federated.01jmjco07bp2n215094tp0264ouh'>
+            <column caption='clean_311_tableau.csv' datatype='table' name='[__tableau_internal_object_id__].[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]' role='measure' type='quantitative' />
+            <column-instance column='[__tableau_internal_object_id__].[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' pivot='key' type='quantitative' />
+            <column caption='Agency' datatype='string' name='[agency]' role='dimension' type='nominal' />
+            <column-instance column='[resolution_hours]' derivation='Avg' name='[avg:resolution_hours:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[agency]' derivation='None' name='[none:agency:nk]' pivot='key' type='nominal' />
+            <column caption='Resolution Hours' datatype='real' name='[resolution_hours]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.01jmjco07bp2n215094tp0264ouh].[none:agency:nk]'>
+            <groupfilter count='8' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='COUNT([agency])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:agency:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.01jmjco07bp2n215094tp0264ouh].[none:agency:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' scope='cols' value='Total Tickets' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.01jmjco07bp2n215094tp0264ouh].[none:agency:nk]' />
+              <text column='[federated.01jmjco07bp2n215094tp0264ouh].[none:agency:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='2.7734806537628174' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.01jmjco07bp2n215094tp0264ouh].[avg:resolution_hours:qk]</rows>
+        <cols>[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]</cols>
+      </table>
+      <simple-id uuid='{5F6D39A2-8CAF-4E44-8B45-D09F4731C29B}' />
+    </worksheet>
+    <worksheet name='Borough Equity'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='clean_311_tableau' name='federated.01jmjco07bp2n215094tp0264ouh' />
+          </datasources>
+          <datasource-dependencies datasource='federated.01jmjco07bp2n215094tp0264ouh'>
+            <column caption='clean_311_tableau.csv' datatype='table' name='[__tableau_internal_object_id__].[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]' role='measure' type='quantitative' />
+            <column-instance column='[__tableau_internal_object_id__].[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[resolution_hours]' derivation='Avg' name='[avg:resolution_hours:qk]' pivot='key' type='quantitative' />
+            <column caption='Borough' datatype='string' name='[borough]' role='dimension' type='nominal' />
+            <column-instance column='[borough]' derivation='None' name='[none:borough:nk]' pivot='key' type='nominal' />
+            <column caption='Resolution Hours' datatype='real' name='[resolution_hours]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.01jmjco07bp2n215094tp0264ouh].[none:borough:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:borough:nk]' member='&quot;BRONX&quot;' />
+              <groupfilter function='member' level='[none:borough:nk]' member='&quot;BROOKLYN&quot;' />
+              <groupfilter function='member' level='[none:borough:nk]' member='&quot;MANHATTAN&quot;' />
+              <groupfilter function='member' level='[none:borough:nk]' member='&quot;QUEENS&quot;' />
+              <groupfilter function='member' level='[none:borough:nk]' member='&quot;STATEN ISLAND&quot;' />
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.01jmjco07bp2n215094tp0264ouh].[none:borough:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.01jmjco07bp2n215094tp0264ouh].[none:borough:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' scope='cols' value='Total Tickets' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.01jmjco07bp2n215094tp0264ouh].[avg:resolution_hours:qk]' palette='orange_blue_white_diverging_10_0' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.01jmjco07bp2n215094tp0264ouh].[avg:resolution_hours:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.01jmjco07bp2n215094tp0264ouh].[none:borough:nk]</rows>
+        <cols>[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]</cols>
+      </table>
+      <simple-id uuid='{F2C5AA2F-5724-4886-813D-EA7085D20609}' />
+    </worksheet>
+    <worksheet name='Submission Channels'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='clean_311_tableau' name='federated.01jmjco07bp2n215094tp0264ouh' />
+          </datasources>
+          <datasource-dependencies datasource='federated.01jmjco07bp2n215094tp0264ouh'>
+            <column caption='clean_311_tableau.csv' datatype='table' name='[__tableau_internal_object_id__].[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]' role='measure' type='quantitative' />
+            <column-instance column='[__tableau_internal_object_id__].[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[resolution_hours]' derivation='Avg' name='[avg:resolution_hours:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[open_data_channel_type]' derivation='None' name='[none:open_data_channel_type:nk]' pivot='key' type='nominal' />
+            <column caption='Open Data Channel Type' datatype='string' name='[open_data_channel_type]' role='dimension' type='nominal' />
+            <column caption='Resolution Hours' datatype='real' name='[resolution_hours]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.01jmjco07bp2n215094tp0264ouh].[none:open_data_channel_type:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:open_data_channel_type:nk]' member='&quot;MOBILE&quot;' />
+              <groupfilter function='member' level='[none:open_data_channel_type:nk]' member='&quot;ONLINE&quot;' />
+              <groupfilter function='member' level='[none:open_data_channel_type:nk]' member='&quot;PHONE&quot;' />
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.01jmjco07bp2n215094tp0264ouh].[none:open_data_channel_type:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.01jmjco07bp2n215094tp0264ouh].[avg:resolution_hours:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.01jmjco07bp2n215094tp0264ouh].[none:open_data_channel_type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.01jmjco07bp2n215094tp0264ouh].[avg:resolution_hours:qk]' scope='cols' value='Avg. Resolution Time (Hours)' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' palette='orange_blue_diverging_10_0' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.01jmjco07bp2n215094tp0264ouh].[none:open_data_channel_type:nk]</rows>
+        <cols>[federated.01jmjco07bp2n215094tp0264ouh].[avg:resolution_hours:qk]</cols>
+      </table>
+      <simple-id uuid='{E7925BC9-34AD-439C-B626-6B9DD0F0D6C9}' />
+    </worksheet>
+    <worksheet name='Top 10 Complaints'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Top 10 Complaints</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='clean_311_tableau' name='federated.01jmjco07bp2n215094tp0264ouh' />
+          </datasources>
+          <datasource-dependencies datasource='federated.01jmjco07bp2n215094tp0264ouh'>
+            <column caption='clean_311_tableau.csv' datatype='table' name='[__tableau_internal_object_id__].[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]' role='measure' type='quantitative' />
+            <column-instance column='[__tableau_internal_object_id__].[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' pivot='key' type='quantitative' />
+            <column caption='Complaint Type' datatype='string' name='[complaint_type]' role='dimension' type='nominal' />
+            <column-instance column='[complaint_type]' derivation='None' name='[none:complaint_type:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.01jmjco07bp2n215094tp0264ouh].[none:complaint_type:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='COUNT([__tableau_internal_object_id__].[clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:complaint_type:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <computed-sort column='[federated.01jmjco07bp2n215094tp0264ouh].[none:complaint_type:nk]' direction='DESC' using='[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' />
+          <slices>
+            <column>[federated.01jmjco07bp2n215094tp0264ouh].[none:complaint_type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' scope='cols' value='Total Tickets' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' palette='orange_blue_diverging_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='legend-title-text'>
+            <format attr='color' field='[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' value='Ticket Volume'>
+              <formatted-text>
+                <run>Ticket Volume</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.01jmjco07bp2n215094tp0264ouh].[none:complaint_type:nk]</rows>
+        <cols>[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]</cols>
+      </table>
+      <simple-id uuid='{11D2C789-F88C-4AB9-8C32-CDD4401EF184}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>NYC 311 Service Request Analysis</run>
+            <run>Æ&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='clean_311_tableau' name='federated.01jmjco07bp2n215094tp0264ouh' />
+      </datasources>
+      <datasource-dependencies datasource='federated.01jmjco07bp2n215094tp0264ouh'>
+        <column-instance column='[open_data_channel_type]' derivation='None' name='[none:open_data_channel_type:nk]' pivot='key' type='nominal' />
+        <column caption='Open Data Channel Type' datatype='string' name='[open_data_channel_type]' role='dimension' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98358' id='37' param='vert' type-v2='layout-flow' w='97664' x='1168' y='821'>
+            <zone h='4000' id='38' type-v2='title' w='97664' x='1168' y='821'>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='94358' id='16' param='vert' type-v2='layout-flow' w='97664' x='1168' y='4821'>
+              <zone h='94358' id='7' param='horz' type-v2='layout-flow' w='97664' x='1168' y='4821'>
+                <zone h='94358' id='5' type-v2='layout-basic' w='74306' x='1168' y='4821'>
+                  <zone h='47176' id='3' name='Top 10 Complaints' w='37150' x='1168' y='4821'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='47176' id='9' name='Borough Equity' w='37156' x='38318' y='4821'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='47182' id='11' name='Agency Performance' w='37150' x='1168' y='51997'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='47182' id='13' name='Submission Channels' w='37156' x='38318' y='51997'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+                <zone fixed-size='160' h='94358' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='23358' x='75474' y='4821'>
+                  <zone h='6667' id='8' name='Top 10 Complaints' pane-specification-id='0' param='[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' type-v2='color' w='23358' x='75474' y='4821'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='6667' id='10' name='Borough Equity' pane-specification-id='0' param='[federated.01jmjco07bp2n215094tp0264ouh].[avg:resolution_hours:qk]' type-v2='color' w='23358' x='75474' y='11488'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='19077' id='12' name='Agency Performance' pane-specification-id='0' param='[federated.01jmjco07bp2n215094tp0264ouh].[none:agency:nk]' type-v2='color' w='23358' x='75474' y='18155'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='13026' id='14' name='Submission Channels' param='[federated.01jmjco07bp2n215094tp0264ouh].[none:open_data_channel_type:nk]' type-v2='filter' values='database' w='23358' x='75474' y='37232'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run fontcolor='#000000' fontname='Benton Sans Book'>NYC 311 Service Request Analysis</run>
+                <run>Æ&#10;</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1500' minheight='1500' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='40' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98358' id='39' param='vert' type-v2='layout-flow' w='97664' x='1168' y='821'>
+                <zone h='4000' id='38' type-v2='title' w='97664' x='1168' y='821'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='47176' id='3' is-fixed='true' name='Top 10 Complaints' w='37150' x='1168' y='4821'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='6667' id='8' name='Top 10 Complaints' pane-specification-id='0' param='[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' type-v2='color' w='23358' x='75474' y='4821'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='47176' id='9' is-fixed='true' name='Borough Equity' w='37156' x='38318' y='4821'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='6667' id='10' name='Borough Equity' pane-specification-id='0' param='[federated.01jmjco07bp2n215094tp0264ouh].[avg:resolution_hours:qk]' type-v2='color' w='23358' x='75474' y='11488'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='47182' id='11' is-fixed='true' name='Agency Performance' w='37150' x='1168' y='51997'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='19077' id='12' name='Agency Performance' pane-specification-id='0' param='[federated.01jmjco07bp2n215094tp0264ouh].[none:agency:nk]' type-v2='color' w='23358' x='75474' y='18155'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='13026' id='14' mode='checkdropdown' name='Submission Channels' param='[federated.01jmjco07bp2n215094tp0264ouh].[none:open_data_channel_type:nk]' type-v2='filter' values='database' w='23358' x='75474' y='37232'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='47182' id='13' is-fixed='true' name='Submission Channels' w='37156' x='38318' y='51997'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{A8BF3FE5-7AC0-4FAF-BAC4-BE45F321AE00}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='Top 10 Complaints'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{CDD7154E-2844-4D3E-A334-43F60CC8F95C}' />
+    </window>
+    <window class='worksheet' name='Borough Equity'>
+      <cards>
+        <edge name='left'>
+          <strip size='224'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.01jmjco07bp2n215094tp0264ouh].[avg:resolution_hours:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A3CB1A91-04BB-4984-BF87-E4234F1E9FC2}' />
+    </window>
+    <window class='worksheet' name='Agency Performance'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.01jmjco07bp2n215094tp0264ouh].[none:agency:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{E63A6086-C411-43A9-8EC5-9109156CD335}' />
+    </window>
+    <window class='worksheet' name='Submission Channels'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.01jmjco07bp2n215094tp0264ouh].[__tableau_internal_object_id__].[cnt:clean_311_tableau.csv_85E3D04D401440B3AE66AC474D6272C5:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{3CD2FF11-6235-4741-AE7C-F2B0551445D0}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Agency Performance'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Borough Equity' />
+        <viewpoint name='Submission Channels' />
+        <viewpoint name='Top 10 Complaints' />
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{8CE3C478-C17E-4B62-9FBF-E9B3DCAF1220}' />
+    </window>
+  </windows>
+</workbook>
